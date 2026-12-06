@@ -10,3 +10,4 @@ __pycche__/
 .env.*
 media/
 staticfiles/
+shopsphere-data.json
