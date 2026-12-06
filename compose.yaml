@@ -1,0 +1,16 @@
+services:
+  web:
+    build: .
+    container_name: shopsphere-web
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+      - shopsphere-db:/app/data
+      - shopsphere-media:/app/media
+
+volumes:
+  shopsphere-db:
+    name: shopsphere-db
+  shopsphere-media:
+    name: shopsphere-media
