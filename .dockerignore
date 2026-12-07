@@ -11,3 +11,4 @@ __pycche__/
 media/
 staticfiles/
 shopsphere-data.json
+*.dump
