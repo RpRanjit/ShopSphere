@@ -38,3 +38,4 @@ htmlcov/
 
 shopsphere-data.json
 *.dump
+shopsphere_media_migration.tar.gz
