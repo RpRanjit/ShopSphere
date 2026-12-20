@@ -81,7 +81,7 @@ jobs:
           tags: |
             type=ref,event=branch
             type=ref,event=pr
-            type=raw,value=latest,enable={{is_default-branch}}
+            type=raw,value=latest,enable={{is_default_branch}}
 
       - name: Log in to Github Container Registry
         if: github.event_name != 'pull_request'
