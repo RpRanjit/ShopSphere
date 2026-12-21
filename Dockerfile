@@ -13,6 +13,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 # 5. Copy the project files into the container
 COPY . .
 
+RUN SECRET_KEY=shopsphere-build-only-secret python manage.py collectstatic --noinput
+
 # 6. Make Django available inside the container
 EXPOSE 8000
 
